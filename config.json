@@ -1,0 +1,100 @@
+{
+  "watch_directory": "/home/acsoliz/Downloads",
+  "enable_logging": false,
+  "log_file": "organizer.log",
+  "categories": {
+    "Programas": {
+      "extensions": [
+        "exe",
+        "dmg",
+        "deb",
+        "appimage",
+        "msi",
+        "pkg",
+        "rpm"
+      ],
+      "destination": "Programas"
+    },
+    "Documentos": {
+      "extensions": [
+        "pdf",
+        "doc",
+        "docx",
+        "txt",
+        "xlsx",
+        "pptx",
+        "odt",
+        "csv"
+      ],
+      "destination": "Documentos"
+    },
+    "Imagenes": {
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "gif",
+        "svg",
+        "webp",
+        "bmp",
+        "ico"
+      ],
+      "destination": "Imagenes"
+    },
+    "Musica": {
+      "extensions": [
+        "mp3",
+        "wav",
+        "flac",
+        "m4a",
+        "ogg",
+        "aac",
+        "wma"
+      ],
+      "destination": "Musica"
+    },
+    "Otros": {
+      "extensions": [],
+      "destination": "Otros"
+    },
+    "Videos": {
+      "extensions": [
+        "mp4",
+        "avi",
+        "mkv",
+        "mov",
+        "webm",
+        "flv",
+        "wmv"
+      ],
+      "destination": "Videos"
+    },
+    "Comprimidos": {
+      "extensions": [
+        "zip",
+        "rar",
+        "7z",
+        "tar",
+        "gz",
+        "bz2",
+        "xz"
+      ],
+      "destination": "Comprimidos"
+    },
+    "Codigo": {
+      "extensions": [
+        "rs",
+        "py",
+        "js",
+        "ts",
+        "java",
+        "cpp",
+        "c",
+        "h",
+        "go",
+        "rb"
+      ],
+      "destination": "Codigo"
+    }
+  }
+}

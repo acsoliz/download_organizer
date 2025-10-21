@@ -1,0 +1,19 @@
+[package]
+name = "download_organizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+walkdir = "2.5.0"           # Para recorrer directorios
+chrono = "0.4.42"          # Para manejar fechas
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"      # Para guardar configuración
+notify = "8.2.0"                    # File watcher - detecta cambios en tiempo real
+notify-debouncer-full = "0.6.0"    # Evita eventos duplicados
+dirs = "6.0.0"                      # Encontrar carpeta Downloads
+eframe = "0.33.0"                  # Framework para egui
+egui = "0.33.0"      
+rfd = "0.15.4"                     # File dialog nativo
+tray-icon = "0.21.1"               # System tray icon
+image = "0.25.8"                   # Para cargar el icono
+gtk = "0.18.2"
